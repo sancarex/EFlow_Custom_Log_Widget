@@ -1,0 +1,6 @@
+Yapılması Gerekenler:
+
+1- "C:\E-Flow\css" klasörüne indirmiş olduğumuz css dosyasını ekliyoruz.
+2- "C:\E-Flow\Views\Task\_TaskDetailPanel.cshtml" dosyasına giderek aşağıdaki kodu ekliyoruz
+
+<link href="~/css/custom_css_log_widget.css?v=@EFlowWebUI.Models.Settings.Version" rel="stylesheet" />
